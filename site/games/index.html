@@ -264,6 +264,21 @@ tbody tr:last-child th,tbody tr:last-child td{border-bottom:none}
 .site-foot nav a:hover{color:var(--gold-bright)}
 .copyright{margin:0;font-size:.88rem;color:#cbbd97}
 .flask-deco{display:flex;justify-content:center;margin:6px 0 22px;color:var(--gold);opacity:.85}
+.divider{display:block;width:min(560px,92%);height:auto;margin:6px auto 28px}
+.spot{display:block;width:min(200px,55%);height:auto;margin:0 auto 24px;border-radius:12px}
+.article-img{width:100%;height:auto;border-radius:12px;margin:0 0 24px}
+.flow{display:flex;flex-direction:column;margin:0 0 28px}
+.flow-box{background:var(--surface);border:1.5px solid var(--gold);border-radius:12px;padding:14px 16px;text-align:center}
+.flow-title{display:block;font-family:var(--font-head);font-weight:700;margin-bottom:4px}
+.flow-cap{display:block;font-size:.88rem;color:var(--ink-soft)}
+.flow-arrow{display:flex;flex-direction:column;align-items:center;justify-content:center;color:var(--accent-ink);font-weight:700;font-size:.92rem;padding:7px 0}
+.flow-arrow::after{content:"↓";font-size:1.05rem;line-height:1}
+@media (min-width:760px){
+.flow{flex-direction:row;align-items:stretch}
+.flow-box{flex:1;display:flex;flex-direction:column;justify-content:center}
+.flow-arrow{flex-direction:row;gap:6px;padding:0 8px}
+.flow-arrow::after{content:"→"}
+}
 </style>
 <title>なぜゲームを遊ぶだけでポイントが貯まるのか｜ポイ活の錬金術師</title>
 <meta content="ゲームを遊ぶだけでポイントがもらえる仕組みを、ゲーム会社の広告費の流れから解説します。時給換算の正直な目安、管理人が使うFREECASHの実践と、日本のポイントサイトとの違い・注意点もまとめました。" name="description"/>
@@ -306,6 +321,15 @@ tbody tr:last-child th,tbody tr:last-child td{border-bottom:none}
 <p>ゲーム案件のポイントは、ゲーム会社が新規プレイヤーを集めるために払う広告費の一部が、プレイヤーに還元されたものです。魔法のような話ではなく、広告の仕組みです。ただし、時間はかかります。「楽して稼げる」ものではない、という点も含めて説明します。</p>
 </div>
 <h2>お金の流れ：誰が、なぜ払うのか</h2>
+<div class="flow">
+<div class="flow-box"><span class="flow-title">ゲーム会社（広告主）</span><span class="flow-cap">新しいプレイヤーを集めるため、広告費を払う</span></div>
+<div class="flow-arrow">広告費</div>
+<div class="flow-box"><span class="flow-title">ポイントサイト／FREECASH</span><span class="flow-cap">広告費を受け取り、一部をプレイヤーに還元する</span></div>
+<div class="flow-arrow">ポイント</div>
+<div class="flow-box"><span class="flow-title">利用者（プレイヤー）</span><span class="flow-cap">ゲームを遊んでポイントを受け取る</span></div>
+<div class="flow-arrow">交換</div>
+<div class="flow-box"><span class="flow-title">換金</span><span class="flow-cap">ポイントを現金・ギフト券などに交換する</span></div>
+</div>
 <h3>1. ゲーム会社は「新しいプレイヤー」に広告費を払っている</h3>
 <p>新しいゲームが公開されても、遊ぶ人がいなければ始まりません。ゲーム会社はプレイヤーを集めるために広告費を使います。テレビCMや動画広告もありますが、その一部が「成果報酬型」という形でポイントサイトやFREECASHのようなサービスに流れています。</p>
 <p>成果報酬型というのは、「インストールされた」「◯日以内にレベル◯◯に到達した」という成果が確認できた分だけ、広告費を払う方式です。払う側からすれば、実際に遊んでくれた人にだけお金を払えるので、無駄がありません。</p>
@@ -331,6 +355,7 @@ tbody tr:last-child th,tbody tr:last-child td{border-bottom:none}
 <p>当サイトの検証記事でも書いたとおり、ポイ活は「作業で稼ぐ」使い方には向きません。ゲーム案件も同じで、「どうせ遊ぶゲームで遊ぶなら、ついでにポイントが付く」「放置できるゲームを回して、コンスタントに少しずつ」という位置づけが現実的です。毎月コンスタントに貯めようとすると案件の中心はゲームになりますが、それは「時給が高いから」ではなく「買い物経由と違って、自分の行動だけで発生させられるから」です。</p>
 <p>→ ポイ活全体の検証は<a href="../honto/">ポイ活ってほんとに稼げる？</a>にまとめています。</p>
 <h2>管理人の実践：FREECASHで放置系ゲームを回しています</h2>
+<img alt="実験室の机に置かれたスマートフォンと砂時計" class="article-img" data-asset="img-games-idle.webp" loading="lazy" src="../assets/img-games-idle.webp"/>
 <p>当サイトの管理人は、ゲーム案件については海外のサービス「FREECASH」を使って、放置系ゲームの案件を回しています。FREECASHでも実際に1万円近くを換金できており、管理人の実感としては、仕組みを理解して使う分には成り立つサービスです（これは管理人個人の申告と感想です）。</p>
 <h3>FREECASHとは</h3>
 <p>FREECASHは、ゲームやアンケート、アプリの案件をこなして「コイン」を貯め、現金やギフト券などに交換する海外の報酬型サービスです。運営はAlmedia（ドイツ・ベルリン）です。基本的な条件は次のとおりです（2026年11月28日に公式ヘルプセンターなどで確認）。</p>
