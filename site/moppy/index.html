@@ -150,6 +150,15 @@ strong{font-weight:700}
 }
 .card-media{aspect-ratio:4/3;overflow:hidden;flex:none}
 .card-media img{width:100%;height:100%;object-fit:cover}
+/* ---------- official visuals: illustration strip (top 1/4) + official banner (bottom 3/4) ---------- */
+.media-stack{aspect-ratio:auto;display:flex;flex-direction:column}
+.media-stack .stack-illust{height:60px;flex:none;overflow:hidden}
+.media-stack .stack-illust img{width:100%;height:100%;object-fit:cover;object-position:center}
+.media-stack .stack-banner{flex:1;display:flex;align-items:center;justify-content:center;background:#fff;padding:14px 16px;min-height:168px;border-top:1px solid var(--line)}
+.media-stack .stack-banner a{display:inline-flex;max-width:100%}
+.media-stack .stack-banner img{width:auto;height:auto;max-width:100%;max-height:150px;object-fit:contain}
+.media-stack .stack-banner img.banner-logo{width:min(320px,100%);max-height:none}
+.official-visual{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;margin:0 0 26px;background:var(--surface)}
 .card-body{padding:18px 20px 20px;display:flex;flex-direction:column;flex:1}
 .card-body h3{margin:0 0 8px;font-size:1.2rem}
 .card-body p{font-size:.95rem;color:var(--ink-soft);margin-bottom:16px}
@@ -315,6 +324,10 @@ tbody tr:last-child th,tbody tr:last-child td{border-bottom:none}
 <section class="is-active" data-desc="モッピーの交換レート1P＝1円、銀行振込は最低300Pから、手数料やポイント有効期限、友達紹介制度を公式ページで確認して紹介します。運営は東証プライム上場の株式会社セレスです。" data-page="moppy" data-title="モッピー｜ポイ活の錬金術師">
 <div class="narrow">
 <h1><a href="https://pc.moppy.jp/entry/invite.php?invite=jEMEe1c3" rel="sponsored noopener" target="_blank">モッピー</a></h1>
+<div class="official-visual media-stack">
+<div class="stack-illust"><img alt="買い物かごの食材とコイン、クレジットカード" loading="lazy" src="../assets/card-moppy.webp"/></div>
+<div class="stack-banner"><a href="https://pc.moppy.jp/entry/invite.php?invite=jEMEe1c3" rel="sponsored noopener" target="_blank"><img alt="モッピー公式バナー（公式サイトへのリンク）" data-asset="banner-moppy.jpg" loading="lazy" src="../assets/banner-moppy.jpg"/></a></div>
+</div>
 <div class="conclusion">
 <span class="label">結論</span>
 <p>銀行振込の最低交換額が300Pと低く、手数料も無料〜数十Pの銀行が多い。運営は上場企業で2005年から続く老舗。</p>
@@ -367,6 +380,7 @@ tbody tr:last-child th,tbody tr:last-child td{border-bottom:none}
 <h3>出典・確認日</h3>
 <ul>
 <li>モッピー公式サイト <a href="https://pc.moppy.jp/entry/invite.php?invite=jEMEe1c3" rel="sponsored noopener" target="_blank">https://pc.moppy.jp/</a>（交換レート・交換先・手数料・友達紹介制度、2026年11月27日確認）</li>
+<li>モッピー公式バナー：モッピー公式サイトのお友達紹介ページで配布されている紹介用バナーを掲載しています。権利者から指摘があった場合は速やかに削除・変更します</li>
 <li>モッピー利用規約 第16条（ポイント獲得が180日間ない場合の取り扱い、2026年11月27日確認）</li>
 <li>モッピー公式FAQ（利用者像の案内、2026年11月27日確認）</li>
 </ul>
