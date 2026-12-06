@@ -150,6 +150,15 @@ strong{font-weight:700}
 }
 .card-media{aspect-ratio:4/3;overflow:hidden;flex:none}
 .card-media img{width:100%;height:100%;object-fit:cover}
+/* ---------- official visuals: illustration strip (top 1/4) + official banner (bottom 3/4) ---------- */
+.media-stack{aspect-ratio:auto;display:flex;flex-direction:column}
+.media-stack .stack-illust{height:60px;flex:none;overflow:hidden}
+.media-stack .stack-illust img{width:100%;height:100%;object-fit:cover;object-position:center}
+.media-stack .stack-banner{flex:1;display:flex;align-items:center;justify-content:center;background:#fff;padding:14px 16px;min-height:168px;border-top:1px solid var(--line)}
+.media-stack .stack-banner a{display:inline-flex;max-width:100%}
+.media-stack .stack-banner img{width:auto;height:auto;max-width:100%;max-height:150px;object-fit:contain}
+.media-stack .stack-banner img.banner-logo{width:min(320px,100%);max-height:none}
+.official-visual{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;margin:0 0 26px;background:var(--surface)}
 .card-body{padding:18px 20px 20px;display:flex;flex-direction:column;flex:1}
 .card-body h3{margin:0 0 8px;font-size:1.2rem}
 .card-body p{font-size:.95rem;color:var(--ink-soft);margin-bottom:16px}
@@ -367,7 +376,7 @@ tbody tr:last-child th,tbody tr:last-child td{border-bottom:none}
   </h2>
 <div class="cards">
 <article class="card">
-<div class="card-media"><img alt="買い物かごの食材とコイン、クレジットカード" data-asset="card-moppy.webp" loading="lazy" src="assets/card-moppy.webp"/></div>
+<div class="card-media media-stack"><div class="stack-illust"><img alt="買い物かごの食材とコイン、クレジットカード" data-asset="card-moppy.webp" loading="lazy" src="assets/card-moppy.webp"/></div><div class="stack-banner"><a href="https://pc.moppy.jp/entry/invite.php?invite=jEMEe1c3" rel="sponsored noopener" target="_blank"><img alt="モッピー公式バナー（公式サイトへのリンク）" data-asset="banner-moppy.jpg" loading="lazy" src="assets/banner-moppy.jpg"/></a></div></div>
 <div class="card-body">
 <h3><a href="https://pc.moppy.jp/entry/invite.php?invite=jEMEe1c3" rel="sponsored noopener" target="_blank">モッピー</a></h3>
 <p>銀行振込は最低300Pから。2005年開始、運営は東証プライム上場の株式会社セレス。交換レートや手数料、友達紹介制度を公式情報でまとめました。</p>
@@ -375,7 +384,7 @@ tbody tr:last-child th,tbody tr:last-child td{border-bottom:none}
 </div>
 </article>
 <article class="card">
-<div class="card-media"><img alt="玄関先の買い物袋とスマートフォン、コインの小皿" data-asset="card-hapitas.webp" loading="lazy" src="assets/card-hapitas.webp"/></div>
+<div class="card-media media-stack"><div class="stack-illust"><img alt="玄関先の買い物袋とスマートフォン、コインの小皿" data-asset="card-hapitas.webp" loading="lazy" src="assets/card-hapitas.webp"/></div><div class="stack-banner"><a href="https://hapitas.jp/appinvite?i=21125601&amp;route=pcText" rel="sponsored noopener" target="_blank"><img alt="ハピタス公式ロゴ（公式サイトへのリンク）" class="banner-logo" data-asset="banner-hapitas.svg" loading="lazy" src="assets/banner-hapitas.svg"/></a></div></div>
 <div class="card-body">
 <h3><a href="https://hapitas.jp/appinvite?i=21125601&amp;route=pcText" rel="sponsored noopener" target="_blank">ハピタス</a></h3>
 <p>現金への交換はデジタルギフト経由なら手数料無料。一方でポイントの有効期限は最終獲得から180日間。制度の要点を公式情報でまとめました。</p>
@@ -383,7 +392,7 @@ tbody tr:last-child th,tbody tr:last-child td{border-bottom:none}
 </div>
 </article>
 <article class="card">
-<div class="card-media"><img alt="錬金術の実験室のフラスコと金色のコイン" data-asset="card-pointincome.webp" loading="lazy" src="assets/card-pointincome.webp"/></div>
+<div class="card-media media-stack"><div class="stack-illust"><img alt="錬金術の実験室のフラスコと金色のコイン" data-asset="card-pointincome.webp" loading="lazy" src="assets/card-pointincome.webp"/></div><div class="stack-banner"><a href="https://pointi.jp/p/?a=rbf881268939" rel="sponsored noopener" target="_blank"><img alt="ポイントインカム公式アプリアイコン（公式サイトへのリンク）" data-asset="banner-pointincome.jpg" loading="lazy" src="assets/banner-pointincome.jpg"/></a></div></div>
 <div class="card-body">
 <h3><a href="https://pointi.jp/p/?a=rbf881268939" rel="sponsored noopener" target="_blank">ポイントインカム</a></h3>
 <p>交換レートは10pt＝1円、交換は5,000pt（500円分）から。有効期限は最終ログインから180日で、ログインで延びる方式。運営はモッピーと同じ株式会社セレス。制度の要点を公式情報でまとめました。</p>
