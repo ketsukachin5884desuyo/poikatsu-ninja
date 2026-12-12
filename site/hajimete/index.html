@@ -289,6 +289,12 @@ tbody tr:last-child th,tbody tr:last-child td{border-bottom:none}
 .flow-arrow{flex-direction:row;gap:6px;padding:0 8px}
 .flow-arrow::after{content:"→"}
 }
+
+/* 3社比較表：スマホで項目列を固定し、重要な行を強調（2026-12-13） */
+.compare-table th[scope="row"],.compare-table thead th:first-child{position:sticky;left:0;background:var(--surface);z-index:1;box-shadow:2px 0 4px rgba(0,0,0,.08)}
+.compare-table tr.key-row td,.compare-table tr.key-row th[scope="row"]{background:color-mix(in srgb,#C9A227 20%,var(--surface));font-weight:700}
+.scroll-hint{display:none}
+@media(max-width:640px){.scroll-hint{display:block;font-size:12.5px;color:var(--muted,#666);margin:0 0 6px}}
 </style>
 <title>ポイ活とは？ポイントサイトの仕組み｜ポイ活の錬金術師</title>
 <meta content="ポイントサイトの三者構造、ポイントの貯め方4ステップ、承認条件や有効期限などの注意点を、数値の煽りなしで仕組みだけ丁寧に解説します。はじめてポイ活をする人のための入門ガイドです。（数値・制度は2026年11月27日〜28日に公式ページで確認）" name="description"/>
@@ -366,6 +372,7 @@ header.site-head{position:static}.site-nav{display:none!important}
 <li><strong>現金・電子マネーなどへ交換する</strong>貯まったポイントは、各サイトの交換先から現金（銀行振込）や電子マネー、ギフト券などに交換できます。最低交換額や手数料はサイトごとに異なります。</li>
 </ol>
 <h2>始める前に知っておきたい注意点</h2>
+<p>ポイントサイトを始める前に、ポイントの有効期限や獲得条件など、つまずきやすい点を先に押さえておくと安心です。</p>
 <h3>ポイントの有効期限はサイトごとに違う</h3>
 <p>「有効期限なし」と案内しているサイトでも、長期間ポイントを獲得しないと失効や資格停止の条件が付いていることがあります。有効期限のルールはサイトごとにまったく違うので、登録したらまず利用規約と交換条件を確認してください。</p>
 <h3>承認条件を外すとポイントが付かない</h3>
@@ -373,20 +380,8 @@ header.site-head{position:static}.site-nav{display:none!important}
 <h3>クレジットカード等のポイントと二重取りできる場合がある</h3>
 <p>ポイントサイトのポイントは、支払いに使うクレジットカードや通販サイト自体のポイントとは別枠です。そのため、条件が合えば複数のポイントを同時に貯められる場合があります。</p>
 <h2>よくある質問</h2>
-<div class="faq">
-<h3>Q. ポイントサイトは、なぜ無料でポイントがもらえるのですか？</h3>
-<p>A. ポイントサイトのポイントは、広告主が支払う広告費の一部を利用者に還元する仕組みで成り立っています。広告主・ポイントサイト・利用者の三者で成り立つため、利用者の登録や利用に料金はかかりません。有料サービスの案件を利用する場合に限り、そのサービス自体の料金が発生します。</p>
-<h3>Q. 貯めたポイントは何に交換できますか？最低いくらから交換できますか？</h3>
-<p>A. 現金（銀行振込）、ギフト券、他社ポイントなどに交換できます。交換レートはサイトごとに異なり、モッピーは1P＝1円、ハピタスは1pt＝1円相当、ポイントインカムは10pt＝1円です。最低交換額もサイトや交換先ごとに異なり、モッピーは銀行振込が300Pから、ポイントインカムは一般に5,000pt（500円）から、ハピタスは現金への直接振込が500ptから（手数料100pt）などとなっています（2026年11月27日〜28日に各公式ページで確認）。</p>
-<h3>Q. ポイントに有効期限はありますか？</h3>
-<p>A. ルールはサイトごとに異なります。ハピタスは最終のポイント獲得日から180日、ポイントインカムは最終ログインから180日が失効の目安です。モッピーはポイント自体に有効期限はありませんが、ポイント獲得が180日間ない場合は会員資格の停止・取消やポイント没収の対象になることがあります。どのサイトでも、定期的にログインしてポイントを獲得していれば失効は防げます。</p>
-<h3>Q. 友達紹介を使うと、紹介された側が損をすることはありますか？</h3>
-<p>A. ありません。友達紹介は、紹介リンクを経由して登録すると、紹介した側と紹介された側の双方に特典が付く制度です。紹介した側の報酬はサイト側が負担するもので、紹介された側のポイントが減ることはありません（ポイントインカムではその旨が明記されています）。特典の内容や条件はサイトごとに異なり、キャンペーンで変わることもあるため、登録前に各公式ページで確認してください。</p>
-<h3>Q. ポイ活では、どのくらい貯まるものですか？</h3>
-<p>A. モッピーの公式FAQでは、無料ゲームやアンケートで月3,000ポイント以上、広告サービスや友達紹介の利用で月10,000ポイント以上を貯めている人が多い、と案内されています。ただしこれは公式の案内であり、収入の保証ではありません。アンケートなどを時給換算すると低くなりがちなため、買い物や申込みの「経由」で貯める使い方を中心に、スキマ時間のお小遣い程度に考えるのが現実的です。詳しくは「<a href="../honto/">ポイ活ってほんとに稼げる？</a>」で確かめています。</p>
-<h3>Q. ポイントを交換して得た利益に、税金はかかりますか？</h3>
-<p>A. ポイントを現金などに交換して得た利益は、その内容によって一時所得または雑所得にあたる場合がある、とされています（国税庁タックスアンサー No.1490「一時所得」参照）。申告の要否は金額や本人の状況によって異なるため、個別の判断が必要な場合は税務署や税理士に相談してください。当サイトでは税務の個別判断は行いません。</p>
-</div>
+<p>ポイントサイトの仕組みや交換、有効期限、税金など、よくいただく疑問への答えは、専用ページにまとめています。</p>
+<p><a class="btn" href="../faq/">よくある質問（全6問）を見る</a></p>
 <h2>次に読む</h2>
 <div class="cards">
 <article class="card">
@@ -429,6 +424,8 @@ header.site-head{position:static}.site-nav{display:none!important}
 <li><a href="../honto/">ほんとに稼げる？</a></li>
 <li><a href="../moppy/">モッピー</a></li>
 <li><a href="../hapitas/">ハピタス</a></li>
+<li><a href="../faq/">よくある質問</a></li>
+<li><a href="../search/">サイト内検索</a></li>
 <li><a href="../about/">このサイトについて</a></li>
 <li><a href="../privacy/">プライバシーポリシー</a></li>
 <li><a href="https://forms.gle/kYJpUJtw3edcbG6L7" rel="noopener" target="_blank">お問い合わせ</a></li>
@@ -438,7 +435,7 @@ header.site-head{position:static}.site-nav{display:none!important}
 </div>
 </footer>
 
-<div class="mnav-overlay" data-mnav-close></div><aside class="mnav-panel" aria-label="ページ一覧"><div class="mnav-panel-head"><span>ページ一覧</span><button class="mnav-close" type="button" data-mnav-close aria-label="メニューを閉じる"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div><ul class="mnav-list"><li><a href="../">トップ</a></li><li><a href="../hajimete/">ポイ活の仕組み</a></li><li><a href="../honto/">ほんとに稼げる？</a></li><li><a href="../osusume/">おすすめ</a></li><li><a href="../games/">ゲームの仕組み</a></li></ul><div class="mnav-group">ポイントサイト</div><ul class="mnav-list"><li><a href="../moppy/">モッピー</a></li><li><a href="../hapitas/">ハピタス</a></li><li><a href="../pointincome/">ポイントインカム</a></li><li><a href="../trophy/">トロフィー制度</a></li></ul><div class="mnav-group">その他</div><ul class="mnav-list"><li><a href="../about/">このサイトについて</a></li><li><a href="../privacy/">プライバシーポリシー</a></li></ul></aside><button class="mnav-top" type="button" aria-label="ページの先頭へ戻る"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V6M6 12l6-6 6 6"/></svg><span>TOP</span></button><script>
+<div class="mnav-overlay" data-mnav-close></div><aside class="mnav-panel" aria-label="ページ一覧"><div class="mnav-panel-head"><span>ページ一覧</span><button class="mnav-close" type="button" data-mnav-close aria-label="メニューを閉じる"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div><ul class="mnav-list"><li><a href="../">トップ</a></li><li><a href="../hajimete/">ポイ活の仕組み</a></li><li><a href="../honto/">ほんとに稼げる？</a></li><li><a href="../osusume/">おすすめ</a></li><li><a href="../games/">ゲームの仕組み</a></li></ul><div class="mnav-group">ポイントサイト</div><ul class="mnav-list"><li><a href="../moppy/">モッピー</a></li><li><a href="../hapitas/">ハピタス</a></li><li><a href="../pointincome/">ポイントインカム</a></li><li><a href="../trophy/">トロフィー制度</a></li></ul><div class="mnav-group">その他</div><ul class="mnav-list"><li><a href="../faq/">よくある質問</a></li><li><a href="../search/">サイト内検索</a></li><li><a href="../about/">このサイトについて</a></li><li><a href="../privacy/">プライバシーポリシー</a></li></ul></aside><button class="mnav-top" type="button" aria-label="ページの先頭へ戻る"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V6M6 12l6-6 6 6"/></svg><span>TOP</span></button><script>
 (function(){
 var b=document.body;
 function close(){b.classList.remove('mnav-open');}

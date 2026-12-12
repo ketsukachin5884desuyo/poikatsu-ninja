@@ -289,6 +289,12 @@ tbody tr:last-child th,tbody tr:last-child td{border-bottom:none}
 .flow-arrow{flex-direction:row;gap:6px;padding:0 8px}
 .flow-arrow::after{content:"→"}
 }
+
+/* 3社比較表：スマホで項目列を固定し、重要な行を強調（2026-12-13） */
+.compare-table th[scope="row"],.compare-table thead th:first-child{position:sticky;left:0;background:var(--surface);z-index:1;box-shadow:2px 0 4px rgba(0,0,0,.08)}
+.compare-table tr.key-row td,.compare-table tr.key-row th[scope="row"]{background:color-mix(in srgb,#C9A227 20%,var(--surface));font-weight:700}
+.scroll-hint{display:none}
+@media(max-width:640px){.scroll-hint{display:block;font-size:12.5px;color:var(--muted,#666);margin:0 0 6px}}
 </style>
 <title>ポイ活サイトのおすすめはこの3社｜ポイ活の錬金術師</title>
 <meta content="モッピー・ハピタス・ポイントインカムの3社を、交換レートなどの数字の比較ではなく「何がうれしいか」という魅力の面から紹介します。タイプ別の選び方と、当サイトの管理人がポイントインカム1つに絞って使う理由まで書きました。（数値・制度は2026年11月27日〜28日に公式ページで確認）" name="description"/>
@@ -465,6 +471,8 @@ header.site-head{position:static}.site-nav{display:none!important}
 <li><a href="../honto/">ほんとに稼げる？</a></li>
 <li><a href="../moppy/">モッピー</a></li>
 <li><a href="../hapitas/">ハピタス</a></li>
+<li><a href="../faq/">よくある質問</a></li>
+<li><a href="../search/">サイト内検索</a></li>
 <li><a href="../about/">このサイトについて</a></li>
 <li><a href="../privacy/">プライバシーポリシー</a></li>
 <li><a href="https://forms.gle/kYJpUJtw3edcbG6L7" rel="noopener" target="_blank">お問い合わせ</a></li>
@@ -474,7 +482,7 @@ header.site-head{position:static}.site-nav{display:none!important}
 </div>
 </footer>
 
-<div class="mnav-overlay" data-mnav-close></div><aside class="mnav-panel" aria-label="ページ一覧"><div class="mnav-panel-head"><span>ページ一覧</span><button class="mnav-close" type="button" data-mnav-close aria-label="メニューを閉じる"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div><ul class="mnav-list"><li><a href="../">トップ</a></li><li><a href="../hajimete/">ポイ活の仕組み</a></li><li><a href="../honto/">ほんとに稼げる？</a></li><li><a href="../osusume/">おすすめ</a></li><li><a href="../games/">ゲームの仕組み</a></li></ul><div class="mnav-group">ポイントサイト</div><ul class="mnav-list"><li><a href="../moppy/">モッピー</a></li><li><a href="../hapitas/">ハピタス</a></li><li><a href="../pointincome/">ポイントインカム</a></li><li><a href="../trophy/">トロフィー制度</a></li></ul><div class="mnav-group">その他</div><ul class="mnav-list"><li><a href="../about/">このサイトについて</a></li><li><a href="../privacy/">プライバシーポリシー</a></li></ul></aside><button class="mnav-top" type="button" aria-label="ページの先頭へ戻る"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V6M6 12l6-6 6 6"/></svg><span>TOP</span></button><script>
+<div class="mnav-overlay" data-mnav-close></div><aside class="mnav-panel" aria-label="ページ一覧"><div class="mnav-panel-head"><span>ページ一覧</span><button class="mnav-close" type="button" data-mnav-close aria-label="メニューを閉じる"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div><ul class="mnav-list"><li><a href="../">トップ</a></li><li><a href="../hajimete/">ポイ活の仕組み</a></li><li><a href="../honto/">ほんとに稼げる？</a></li><li><a href="../osusume/">おすすめ</a></li><li><a href="../games/">ゲームの仕組み</a></li></ul><div class="mnav-group">ポイントサイト</div><ul class="mnav-list"><li><a href="../moppy/">モッピー</a></li><li><a href="../hapitas/">ハピタス</a></li><li><a href="../pointincome/">ポイントインカム</a></li><li><a href="../trophy/">トロフィー制度</a></li></ul><div class="mnav-group">その他</div><ul class="mnav-list"><li><a href="../faq/">よくある質問</a></li><li><a href="../search/">サイト内検索</a></li><li><a href="../about/">このサイトについて</a></li><li><a href="../privacy/">プライバシーポリシー</a></li></ul></aside><button class="mnav-top" type="button" aria-label="ページの先頭へ戻る"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V6M6 12l6-6 6 6"/></svg><span>TOP</span></button><script>
 (function(){
 var b=document.body;
 function close(){b.classList.remove('mnav-open');}
