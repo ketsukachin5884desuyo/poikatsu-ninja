@@ -423,6 +423,8 @@ header.site-head{position:static}.site-nav{display:none!important}
       });
       count.textContent = q ? (hits.length + "件のページが見つかりました") : ("全" + INDEX.length + "ページ");
     }
+    var q0 = new URLSearchParams(window.location.search).get("q");
+    if (q0) input.value = q0;
     input.addEventListener("input", render);
     render();
   })();
